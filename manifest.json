@@ -1,0 +1,8 @@
+{
+  "version": "1.21.0",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.21.0/NAVIlauncher.exe",
+  "sha256": "605A8C24880E0CE6722C9929678A705A2D3FFA723692EBA966AF53E33B0E9E91",
+  "size": 59635336,
+  "mirrors": [],
+  "notes": "Исправлены автообновление, чат, выход и выбор клиента"
+}
