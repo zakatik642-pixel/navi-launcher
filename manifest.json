@@ -1,8 +1,8 @@
 {
-  "version": "1.24.2",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.2/NAVIlauncher.exe",
-  "sha256": "9846D158FB974ACC309B142A043B3754F76D290CCEDE30DA2083EB170798354A",
-  "size": 59650061,
+  "version": "1.24.3",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.3/NAVIlauncher.exe",
+  "sha256": "8D7C46978B4D00CB9DDF5508D45F422EF1B8EBA103C2ADB8877FB2011E08A393",
+  "size": 59653215,
   "mirrors": [],
-  "notes": "Список визуалов очищен"
+  "notes": "Новый раздел «Моды»"
 }
