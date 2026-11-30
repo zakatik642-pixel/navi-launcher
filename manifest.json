@@ -1,8 +1,8 @@
 {
-  "version": "1.24.12",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.12/NAVIlauncher.exe",
-  "sha256": "20BCF1D1D6A8603429BE064CB456B0934389BD311DF91300E96181C9CC602A12",
-  "size": 60689603,
+  "version": "1.24.13",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.13/NAVIlauncher.exe",
+  "sha256": "31DC478E7E2189D6BAC4D0FF646EC217C842B4826DFE25DB5F29073C2D7134CC",
+  "size": 60839249,
   "mirrors": [],
-  "notes": "SkyCore 26.2 и обложка"
+  "notes": "NeverLose 1.21.11 и обложка"
 }
