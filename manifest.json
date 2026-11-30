@@ -1,8 +1,8 @@
 {
-  "version": "1.24.17",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.17/NAVIlauncher.exe",
-  "sha256": "A4DBB635707C5B07523F900F867392FDF6D1CD8CAF6CB8845ECD5BC6EDAE1376",
-  "size": 61203564,
+  "version": "1.24.18",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.18/NAVIlauncher.exe",
+  "sha256": "517E9670DF38B433786D7624168A2DDC89F3760D6046D59F9E36AD0E2390B32B",
+  "size": 61208219,
   "mirrors": [],
-  "notes": "Обложка Void 1.21.11"
+  "notes": "Toshiba 1.21.4 и обложка"
 }
