@@ -1,4 +1,82 @@
 {
   "updated": "2026-11-30",
-  "items": []
+  "items": [
+    {
+      "id": "fever-visual",
+      "name": "Fever Visual",
+      "desc": "Recode 1.0 · 1.21.11",
+      "version": "Recode 1.0",
+      "mc": "1.21.11",
+      "file": "fever-visual-1.21.11.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/fever-visual-1.21.11.jar",
+      "size": 30997182,
+      "sha512": "dfc60c32bdf9af12ad0f12c39b3b28328b4ec724e7699b4651fade99fc9ae36ee83331a149d9ee92e7c00fbb4438b4ebe4a848be1e89d5906f90a10090df1dba"
+    },
+    {
+      "id": "kimiko-privacy",
+      "name": "Kimiko Privacy",
+      "desc": "Приватность и визуал · нужен Kotlin",
+      "version": "1.5-privacy",
+      "mc": "1.21.11",
+      "file": "kimiko-privacy-1.5-privacy.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/kimiko-privacy-1.5-privacy.jar",
+      "size": 57964562,
+      "sha512": "912c075202dfc32efceec64adb2e9df3628d0ae836e951fd8ee89bf31b2224b33477922c92c38a8fde34717d761898ee30780f0a9bdfc7d019fac40fa2bf36bd"
+    },
+    {
+      "id": "evolutiondlc",
+      "name": "EvolutionDLC",
+      "desc": "Визуал EvolutionDLC (evovis)",
+      "version": "2026.9.30",
+      "mc": "26.2",
+      "file": "evovis-26.2.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/evovis-26.2.jar",
+      "size": 64151495,
+      "sha512": "69fd9cf0ac141d21cba9ebc9c21bbb43d31b097d37afd3cc5be241dbfc42746c92afa03768f766de43cccabb45562b771fd8a7d86c9614451014360f8d5116a7"
+    },
+    {
+      "id": "littlevisuals",
+      "name": "LittleVisuals",
+      "desc": "Визуальный мод · нужна Figura",
+      "version": "2.1",
+      "mc": "1.21.4",
+      "file": "LittleVisuals 2.1 .jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/LittleVisuals.2.1.jar",
+      "size": 68218703,
+      "sha512": "ed289b869a2386487f2a15fb380856b160d08aad4ba3306c778415030f9f2438ddf754f4ce9b4286448676b7b340fc7b785569802ce91bf0954a1b7f53e14f32"
+    },
+    {
+      "id": "doomvisuals",
+      "name": "DoomVisual",
+      "desc": "Doom visual, бета",
+      "version": "beta",
+      "mc": "1.21.4",
+      "file": "doom beta by я короче.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/doom.beta.by.jar",
+      "size": 74938098,
+      "sha512": "887e2f52f641e96336e73486ae55854330dfe67b2dfea4f40dba363f9bda54aaca22748f3576d0a6809647a47138d7f3d6b1ca8c44404b138b8527ae4cd610ed"
+    },
+    {
+      "id": "auravisuals",
+      "name": "AuraVisuals",
+      "desc": "Визуальный клиент",
+      "version": "1.21.11",
+      "mc": "1.21.11",
+      "file": "AuraVisual.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/AuraVisual.jar",
+      "size": 152516434,
+      "sha512": "0a64726d37eeb57e42120781a368841d99e69ca1f827d42dc572dccd1a8d04b02d30dd02c0b26f58bba68ddaca3aaca21741396635f47952cc57ccbed78e1d39"
+    },
+    {
+      "id": "andromeda",
+      "name": "Andromeda",
+      "desc": "Визуал, HUD и голосовой помощник",
+      "version": "1.2.1 Halloween",
+      "mc": "1.21.11",
+      "file": "Andromeda 1.2.1 Halloween.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/Andromeda.1.2.1.Halloween.jar",
+      "size": 183601299,
+      "sha512": "8e05f3d52df1ed3e4fcba77510996b5bdd78771beb57b20f4e259b5b43054e41f35e2c35e6335574f1bf4fefa6512d62ad051db089abe193e28a6bcf5c75bd81"
+    }
+  ]
 }
