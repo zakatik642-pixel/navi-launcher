@@ -1,8 +1,8 @@
 {
-  "version": "1.23.2",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.23.2/NAVIlauncher.exe",
-  "sha256": "D9A9AF51F4B34E4FE3C9085BF54B505DB2684206ADDB9DB0166DABF892012444",
-  "size": 59643081,
+  "version": "1.23.3",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.23.3/NAVIlauncher.exe",
+  "sha256": "85A0AACF8697E6215EF2DC986C8D40C81D5500394A08BE197EA67DA991BDCE07",
+  "size": 59641378,
   "mirrors": [],
-  "notes": "Запуск клиентов с -noverify: исправлен VerifyError у обфусцированных сборок"
+  "notes": "Каталог без NaviDLC 26.2"
 }
