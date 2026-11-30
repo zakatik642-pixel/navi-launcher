@@ -1,8 +1,8 @@
 {
-  "version": "1.24.8",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.8/NAVIlauncher.exe",
-  "sha256": "189D82832B60114F97B487FFDD0843829B2A9D2969278F371520459E4B187CD3",
-  "size": 60092689,
+  "version": "1.24.9",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.9/NAVIlauncher.exe",
+  "sha256": "8E305824E3DA6F6D662C2438168E7EE5A972EC85EEA080F0710D1B0A39E43E60",
+  "size": 60246474,
   "mirrors": [],
-  "notes": "Meow 1.21.11 и его обложка"
+  "notes": "Обложка DeadCode 1.21.11"
 }
