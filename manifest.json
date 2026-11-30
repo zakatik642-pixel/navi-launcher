@@ -1,8 +1,8 @@
 {
-  "version": "1.24.13",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.13/NAVIlauncher.exe",
-  "sha256": "31DC478E7E2189D6BAC4D0FF646EC217C842B4826DFE25DB5F29073C2D7134CC",
-  "size": 60839249,
+  "version": "1.24.14",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.14/NAVIlauncher.exe",
+  "sha256": "B8FFD41FC17A5F17574B9873CA5A20E2EBC3483A32ECE21DFCC6F7E8EB44FCDF",
+  "size": 60842382,
   "mirrors": [],
-  "notes": "NeverLose 1.21.11 и обложка"
+  "notes": "Анимации интерфейса"
 }
