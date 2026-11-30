@@ -1,8 +1,8 @@
 {
-  "version": "1.24.16",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.16/NAVIlauncher.exe",
-  "sha256": "B56AE43C9A43F2EE3A5FA4F654C51F6A92F8BA3F8ABEDB2BB6BCA34A7801D643",
-  "size": 60847199,
+  "version": "1.24.17",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.17/NAVIlauncher.exe",
+  "sha256": "A4DBB635707C5B07523F900F867392FDF6D1CD8CAF6CB8845ECD5BC6EDAE1376",
+  "size": 61203564,
   "mirrors": [],
-  "notes": "Анимации интерфейса и стабильность каталога"
+  "notes": "Обложка Void 1.21.11"
 }
