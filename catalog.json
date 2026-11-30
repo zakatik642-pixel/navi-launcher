@@ -367,45 +367,6 @@
       }
     },
     {
-      "id": "navidlc-26.2",
-      "name": "NaviDLC 26.2",
-      "version": "26.2",
-      "file": "navidlc-26.2.zip",
-      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/v1.9.1/navidlc-26.2.zip",
-      "size": 2590910,
-      "sha256": "A5EB290E835948744E951186000F6E1A7179E1B35FFD9B1777CC932E2E95D8B6",
-      "note": "26.2 · мод поверх рантайма",
-      "base": "base-26.2",
-      "entry": {
-        "java": "{base}/offline-run/java/bin/java.exe",
-        "classpathFile": "{base}/offline-run/classpath.json",
-        "classpathRoot": "{base}/offline-run/libs",
-        "classpathExtra": [
-          "{base}/offline-run/minecraft.jar"
-        ],
-        "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-        "version": "26.2",
-        "assetIndex": "32",
-        "assetsDir": "{base}/offline-run/assets",
-        "gameDir": "game",
-        "nativesDir": "{base}/offline-run/libs/windows-x64",
-        "tempDir": "{base}/offline-run/temp",
-        "javaFlags": [
-          "--enable-native-access=ALL-UNNAMED",
-          "--sun-misc-unsafe-memory-access=allow",
-          "-noverify",
-          "-XX:-UsePerfData"
-        ],
-        "jvmArgs": [
-          "-Dfabric.gameJarPath={base}/offline-run/minecraft.jar",
-          "-Duser.home={base}/offline-run/profile",
-          "-Djava.io.tmpdir={base}/offline-run/temp"
-        ],
-        "width": 1100,
-        "height": 680
-      }
-    },
-    {
       "id": "ryzen-26.2",
       "name": "Ryzen 26.2",
       "version": "26.2",
