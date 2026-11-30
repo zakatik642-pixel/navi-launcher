@@ -1,8 +1,8 @@
 {
-  "version": "1.21.1",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.21.1/NAVIlauncher.exe",
-  "sha256": "A07046EE805680BD88051E34172D1CFCCBEEB8A2F966F8755D5128796BC4CAF3",
-  "size": 59638291,
+  "version": "1.22.0",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.22.0/NAVIlauncher.exe",
+  "sha256": "7D676E4297161BAFFC21E9AE3A4E7BD32FF65B483FD6CF6FF065478A53D6EDBD",
+  "size": 59641728,
   "mirrors": [],
-  "notes": "100 цветов интерфейса, исправления 1.21.0"
+  "notes": "Поиск клиентов, докачка, обновление каталога, рекорды игр, громкость, код выхода"
 }
