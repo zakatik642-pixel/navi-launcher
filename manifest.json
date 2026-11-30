@@ -1,8 +1,8 @@
 {
-  "version": "1.24.15",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.15/NAVIlauncher.exe",
-  "sha256": "EE54EE3E6F9283246AF3CC3E171148E701A582D4FE15669DD5427AE94C9F7A74",
-  "size": 60843647,
+  "version": "1.24.16",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.16/NAVIlauncher.exe",
+  "sha256": "B56AE43C9A43F2EE3A5FA4F654C51F6A92F8BA3F8ABEDB2BB6BCA34A7801D643",
+  "size": 60847199,
   "mirrors": [],
-  "notes": "Скрытая консоль клиентов"
+  "notes": "Анимации интерфейса и стабильность каталога"
 }
