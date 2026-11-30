@@ -1,8 +1,8 @@
 {
-  "version": "1.24.1",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.1/NAVIlauncher.exe",
-  "sha256": "09EA7344CCAA9967BB7DD6BF5C6CF0EA5916010364F708D86493B8F82AEB4B97",
-  "size": 59652171,
+  "version": "1.24.2",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.2/NAVIlauncher.exe",
+  "sha256": "9846D158FB974ACC309B142A043B3754F76D290CCEDE30DA2083EB170798354A",
+  "size": 59650061,
   "mirrors": [],
-  "notes": "Исправлено обновление: подмена exe с повторами и проверкой размера"
+  "notes": "Список визуалов очищен"
 }
