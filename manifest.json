@@ -1,8 +1,8 @@
 {
-  "version": "1.23.0",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.23.0/NAVIlauncher.exe",
-  "sha256": "55395D1DC7A47B3511CF0A6B878BA7548D7B9F56659F3139383ADC850EE362E2",
-  "size": 59640905,
+  "version": "1.23.1",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.23.1/NAVIlauncher.exe",
+  "sha256": "787EE6348E3A8702ED55664F65558BCCCE02D80AB9A4489101EBA43B0B1D50A3",
+  "size": 59643360,
   "mirrors": [],
-  "notes": "Выбор папки и диска при скачивании клиента, выбор запоминается"
+  "notes": "Скрыто консольное окно java при запуске клиента"
 }
