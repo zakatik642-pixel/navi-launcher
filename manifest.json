@@ -1,8 +1,8 @@
 {
-  "version": "1.24.18",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.18/NAVIlauncher.exe",
-  "sha256": "517E9670DF38B433786D7624168A2DDC89F3760D6046D59F9E36AD0E2390B32B",
-  "size": 61208219,
+  "version": "1.24.19",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.19/NAVIlauncher.exe",
+  "sha256": "FD4162FC3E6D938675672728FA1834670A1F4C10C416705EC43310A7FE921675",
+  "size": 61256128,
   "mirrors": [],
-  "notes": "Toshiba 1.21.4 и обложка"
+  "notes": "Grim 26.2 и обложка"
 }
