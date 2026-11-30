@@ -1,8 +1,8 @@
 {
-  "version": "1.24.21",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.21/NAVIlauncher.exe",
-  "sha256": "0F7D65AF8564AEF2B92EBDA947682B3948DAECBDA473C1CB67F3D16C57147CE2",
-  "size": 61414918,
+  "version": "1.24.22",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.22/NAVIlauncher.exe",
+  "sha256": "91CC43A57DBEE738706BBFA073700FFBD5AE7D65D1DF7E98DC8B1B507E2B5983",
+  "size": 61471445,
   "mirrors": [],
-  "notes": "Обложка Essence 1.21.4"
+  "notes": "Catlavan 1.16.5 и обложка"
 }
