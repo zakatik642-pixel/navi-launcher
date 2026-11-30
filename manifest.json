@@ -1,8 +1,8 @@
 {
-  "version": "1.24.19",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.19/NAVIlauncher.exe",
-  "sha256": "FD4162FC3E6D938675672728FA1834670A1F4C10C416705EC43310A7FE921675",
-  "size": 61256128,
+  "version": "1.24.20",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.20/NAVIlauncher.exe",
+  "sha256": "F0C76C77C8C77FA7FEEA1B26E9C057A549869238B2DE3497DE5F965B26CB999E",
+  "size": 61350925,
   "mirrors": [],
-  "notes": "Grim 26.2 и обложка"
+  "notes": "Обложка Zedge 1.21.4"
 }
