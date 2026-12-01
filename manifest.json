@@ -1,8 +1,8 @@
 {
-  "version": "1.24.29",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.29/NAVIlauncher.exe",
-  "sha256": "2574C453912D69CFE668BB346AF1E87024E4DAE62833B8FF09AB322D62DBB289",
-  "size": 61765769,
+  "version": "1.24.30",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.30/NAVIlauncher.exe",
+  "sha256": "8023FCAC0CD6258110BC4EC627FC56EB84CF2856D977873BEC9B02AD97F62BA4",
+  "size": 61770644,
   "mirrors": [],
-  "notes": "Больше украшений и анимаций"
+  "notes": "Каталог визуалов переделан в карточки: градиентные обложки с буквой, бейдж версии, подсветка карточки, собственные кнопки установки и поиск по визуалам."
 }
