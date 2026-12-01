@@ -1,8 +1,8 @@
 {
-  "version": "1.24.26",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.26/NAVIlauncher.exe",
-  "sha256": "9CF36AB7628C6998B1FE9420CCEF51790E436316973B8A75D109881BBDEEF30C",
-  "size": 61757806,
+  "version": "1.24.27",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.27/NAVIlauncher.exe",
+  "sha256": "97C14F7079AB854091C12E0F8C70CEC225502B16EBD96D458756CD61DF94ED63",
+  "size": 61754971,
   "mirrors": [],
-  "notes": "Liminar free и обложка"
+  "notes": "Починка путей запуска клиентов"
 }
