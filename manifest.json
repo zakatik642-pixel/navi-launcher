@@ -1,8 +1,8 @@
 {
-  "version": "1.24.27",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.27/NAVIlauncher.exe",
-  "sha256": "97C14F7079AB854091C12E0F8C70CEC225502B16EBD96D458756CD61DF94ED63",
-  "size": 61754971,
+  "version": "1.24.28",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.28/NAVIlauncher.exe",
+  "sha256": "1151D95AEDAAEA6F8C302FFEB09547D7B6FE8B43BDCDA8B07848536F81CBC46F",
+  "size": 61761383,
   "mirrors": [],
-  "notes": "Починка путей запуска клиентов"
+  "notes": "Больше украшений и анимаций"
 }
