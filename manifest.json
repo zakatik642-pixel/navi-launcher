@@ -1,8 +1,8 @@
 {
-  "version": "1.24.31",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.31/NAVIlauncher.exe",
-  "sha256": "D74961E526583C4AA5437B43795CB17A58F47A6D9BFA3A2FE969DD771F51ECC7",
-  "size": 61788758,
+  "version": "1.24.32",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.32/NAVIlauncher.exe",
+  "sha256": "9D6FB9802C6E124EBED3EB106F611CE53C43848A3D4F1C061A5E1FB6F0D11645",
+  "size": 61793047,
   "mirrors": [],
-  "notes": "У Combatant 26.2 появилась своя обложка в каталоге."
+  "notes": "Анимации на максимум: параллакс фона и звёздная пыль, наклон карточек за курсором, вращающееся кольцо выбранного клиента, объёмное появление карточек, периодический блик логотипа, пульс-кольцо в статус-баре, дыхание hero-карточки и заголовка новостей, вспышка индикатора вкладок."
 }
