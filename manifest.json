@@ -1,8 +1,8 @@
 {
-  "version": "1.24.34",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.34/NAVIlauncher.exe",
-  "sha256": "139AD181B5354B7944C3C15A2D9A343A8A7AC2A0206F10CB6F92981391DA099F",
-  "size": 61795502,
+  "version": "1.24.35",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.35/NAVIlauncher.exe",
+  "sha256": "9890EF29604FC184AEA8830B9D561A02F71F5CDD6C12507560DE671CC17FB6E1",
+  "size": 63624798,
   "mirrors": [],
-  "notes": "Блик на логотипе теперь идёт по форме логотипа: скруглённая плитка и буква N, без квадратного блика поверх углов."
+  "notes": "Исправлен запуск клиентов: в launch.args без --gameDir подставляется папка игры, сборкам без флага -cp добавляется classpath, Fabric Loader 0.20.1 идёт в комплекте и автоматически заменяет старые версии (0.19.5) — клиенты больше не падают и не грузят ваниль."
 }
