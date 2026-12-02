@@ -1,8 +1,8 @@
 {
-  "version": "1.24.45",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.45/NAVIlauncher.exe",
-  "sha256": "4C29D6CE55E04C877DC2E1FB5EC5615EE5552B6CA25B26B1999647E5494B6803",
-  "size": 63655323,
+  "version": "1.24.46",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.46/NAVIlauncher.exe",
+  "sha256": "38D8DD417FF2C79A39E36C4271DBECDFBABD456D9348D2000FE08B3EA21A94E0",
+  "size": 63656783,
   "mirrors": [],
-  "notes": "Каталог: у всех 43 клиентов появились описания — что за сборка, версия и чем она отличается. Описание показывается в панели каталога под названием клиента."
+  "notes": "Пасхалки: код Konami, IDDQD, Herobrine и Show me the money, пять кликов по логотипу — всплывают достижения; на hero-карточке сплэш в духе Minecraft."
 }
