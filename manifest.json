@@ -1,8 +1,8 @@
 {
-  "version": "1.24.33",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.33/NAVIlauncher.exe",
-  "sha256": "D27B8D1ECEF68394C6FC01B8FCBF5D3269D4B9A1F22A23F07027D66D77423C4E",
-  "size": 61794464,
+  "version": "1.24.34",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.34/NAVIlauncher.exe",
+  "sha256": "139AD181B5354B7944C3C15A2D9A343A8A7AC2A0206F10CB6F92981391DA099F",
+  "size": 61795502,
   "mirrors": [],
-  "notes": "Каталог разделён на два вида: «Чит-клиенты» и «Визуалы». Переключатель видов, общий поиск под выбранный вид, аккуратные кнопки-таблетки и чистая шапка раздела."
+  "notes": "Блик на логотипе теперь идёт по форме логотипа: скруглённая плитка и буква N, без квадратного блика поверх углов."
 }
