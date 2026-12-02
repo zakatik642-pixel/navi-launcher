@@ -293,9 +293,9 @@
       "name": "Combatant 26.2",
       "version": "26.2",
       "file": "combatant-26.2.zip",
-      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/v1.9.1/combatant-26.2.zip",
-      "size": 63613069,
-      "sha256": "2B453016F891D62590EDF99AAA15A3D6A1C599B19AF6F3A4E3E87FC824BBB76F",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/v1.9.2/combatant-26.2.zip",
+      "size": 63604419,
+      "sha256": "F516126C510F01F12493031ADB64A9158F281ABD805AF3F232E46C2A3901B740",
       "note": "26.2 · мод поверх рантайма",
       "base": "base-26.2",
       "entry": {
