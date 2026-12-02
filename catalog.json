@@ -39,7 +39,8 @@
         ],
         "width": 1100,
         "height": 680
-      }
+      },
+      "description": "Полная сборка 26.2 (687 МБ) со своим рантаймом: ставится отдельной папкой и базы не требует."
     },
     {
       "id": "me0w-1.21.11",
@@ -53,7 +54,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "java21/bin/java.exe"
-      }
+      },
+      "description": "Полная сборка Meow 1.21.11 (769 МБ): свой рантайм, в game/mods клиентский jar и fabric-api."
     },
     {
       "id": "deadcode-1.21.11",
@@ -76,7 +78,8 @@
           "DC_OFFLINE_ROOT": "{dir}\\offline"
         },
         "console": true
-      }
+      },
+      "description": "Сборка DeadCode 1.21.11 (917 МБ) со своей консолью: без неё guard клиента закрывает игру."
     },
     {
       "id": "deluxe-1.21.11",
@@ -93,7 +96,8 @@
         "keybinds": {
           "key_key.deluxe.clickgui": "key.keyboard.p"
         }
-      }
+      },
+      "description": "DELUXE 1.21.11 FIX (578 МБ): полный клиент, свой рантайм и клиентский jar."
     },
     {
       "id": "nekto-1.21.11",
@@ -110,7 +114,8 @@
         "keybinds": {
           "key_key.deluxe.clickgui": "key.keyboard.p"
         }
-      }
+      },
+      "description": "Nekto 1.21.11 (640 МБ): полная сборка с fabric-api, запускается из своей папки."
     },
     {
       "id": "skycore-26.2",
@@ -148,7 +153,8 @@
         ],
         "width": 1100,
         "height": 680
-      }
+      },
+      "description": "SkyCore 26.2 (741 МБ): полный клиент со своим рантаймом под 26.2."
     },
     {
       "id": "n3v3rlose-1.21.11",
@@ -163,7 +169,8 @@
         "argFile": "launch.args",
         "java": "java21/bin/java.exe",
         "version": "1.21.11"
-      }
+      },
+      "description": "NeverLose 1.21.11 (735 МБ): полная сборка, в модах клиентский jar и fabric-api."
     },
     {
       "id": "void-1.21.11",
@@ -178,7 +185,8 @@
         "version": "1.21.11",
         "java": "java21/bin/java.exe",
         "argFile": "launch.args"
-      }
+      },
+      "description": "Void 1.21.11 (874 МБ): полный клиент со своим рантаймом, отдельная папка."
     },
     {
       "id": "toshiba-1.21.4",
@@ -193,7 +201,8 @@
         "version": "1.21.4",
         "java": "java21/bin/java.exe",
         "argFile": "launch.args"
-      }
+      },
+      "description": "Toshiba 1.21.4 (792 МБ): полная сборка под 1.21.4 со своим рантаймом."
     },
     {
       "id": "gr1m-26.2",
@@ -230,7 +239,8 @@
         ],
         "width": 1100,
         "height": 680
-      }
+      },
+      "description": "Grim 26.2 (733 МБ): полный клиент со своим рантаймом под 26.2."
     },
     {
       "id": "zedge-1.21.4",
@@ -244,7 +254,8 @@
       "entry": {
         "bat": "ZedgeOffline/start.bat",
         "console": true
-      }
+      },
+      "description": "Zedge 1.21.4 (777 МБ): визуальная сборка с Iris и Sodium — 19 модов, шейдеры поддерживаются."
     },
     {
       "id": "essence-1.21.4",
@@ -258,7 +269,8 @@
       "entry": {
         "bat": "Essence-1.21.4/START-ESSENCE.bat",
         "console": true
-      }
+      },
+      "description": "Essence 1.21.4 (550 МБ): полный клиент под 1.21.4, свой рантайм."
     },
     {
       "id": "catlavan",
@@ -272,7 +284,8 @@
       "entry": {
         "bat": "START_CATLAVAN_OFFLINE.bat",
         "console": true
-      }
+      },
+      "description": "Catlavan 1.16.5 (707 МБ): отдельный jar-клиент со своей Java 17 и bat-запуском, база 1.21.x не нужна."
     },
     {
       "id": "zenith-cosmetics",
@@ -286,7 +299,8 @@
       "entry": {
         "powershell": "offline/launch.ps1",
         "console": true
-      }
+      },
+      "description": "Zenith Opus 1.21.11 (714 МБ): сборка с косметикой, запускается своим PowerShell-скриптом."
     },
     {
       "id": "combatant-26.2",
@@ -325,7 +339,8 @@
         ],
         "width": 1100,
         "height": 680
-      }
+      },
+      "description": "Combatant 26.2 — PvP-мод поверх общего рантайма 26.2 (fabric-api + combatant.jar); sodium-шейдеры из архива убраны."
     },
     {
       "id": "expcrime-26.2",
@@ -364,7 +379,8 @@
         ],
         "width": 1100,
         "height": 680
-      }
+      },
+      "description": "Expcrime 26.2 — мод поверх базы 26.2; требует Fabric Loader 0.20.1+, лаунчер подставляет его сам."
     },
     {
       "id": "ryzen-26.2",
@@ -403,7 +419,8 @@
         ],
         "width": 1100,
         "height": 680
-      }
+      },
+      "description": "Ryzen 26.2 — клиентский мод поверх базы 26.2: только его jar и fabric-api."
     },
     {
       "id": "wexside-26.2",
@@ -442,7 +459,8 @@
         ],
         "width": 1100,
         "height": 680
-      }
+      },
+      "description": "Wexside 26.2 — мод поверх базы 26.2, требует Fabric Loader 0.20.1+."
     },
     {
       "id": "systemsrc-26.2",
@@ -481,7 +499,8 @@
         ],
         "width": 1100,
         "height": 680
-      }
+      },
+      "description": "SystemSRC 26.2 — мод поверх базы 26.2, без отдельного рантайма."
     },
     {
       "id": "aegis-1.21.11",
@@ -496,7 +515,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/java21/bin/java.exe"
-      }
+      },
+      "description": "Aegis 1.21.11 — мод поверх базы 1.21.11, около 50 модов: боевые и визуальные модули."
     },
     {
       "id": "ancient-1.21.11",
@@ -511,7 +531,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/java21/bin/java.exe"
-      }
+      },
+      "description": "ANCIENT 1.21.11 — клиентский мод поверх базы 1.21.11 с fabric-api."
     },
     {
       "id": "flow-1.21.11",
@@ -526,7 +547,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/java21/bin/java.exe"
-      }
+      },
+      "description": "Flow 1.21.11 — мод поверх базы 1.21.11."
     },
     {
       "id": "troxill-1.21.11",
@@ -541,7 +563,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/java21/bin/java.exe"
-      }
+      },
+      "description": "Troxill 1.21.11 — мод поверх базы 1.21.11."
     },
     {
       "id": "wexside-1.21.11",
@@ -556,7 +579,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/java21/bin/java.exe"
-      }
+      },
+      "description": "Wexside 1.21.11 — мод поверх базы 1.21.11."
     },
     {
       "id": "timoha-1.21.11",
@@ -571,7 +595,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/java21/bin/java.exe"
-      }
+      },
+      "description": "Timoha 1.21.11 — мод поверх базы 1.21.11."
     },
     {
       "id": "naviclient-1.21.11",
@@ -586,7 +611,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/java21/bin/java.exe"
-      }
+      },
+      "description": "NaviClient 1.21.11 — мод поверх базы 1.21.11, требует Loader 0.20.0+."
     },
     {
       "id": "flow-reconstruct-1.21.11",
@@ -601,7 +627,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/java21/bin/java.exe"
-      }
+      },
+      "description": "Flow Reconstruct 1.21.11 — переработанная версия Flow поверх базы 1.21.11."
     },
     {
       "id": "systemsrc-1.21.11",
@@ -616,7 +643,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/java21/bin/java.exe"
-      }
+      },
+      "description": "SystemSRC 1.21.11 — мод поверх базы 1.21.11."
     },
     {
       "id": "brokke-1.21.11",
@@ -631,7 +659,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/java21/bin/java.exe"
-      }
+      },
+      "description": "Brokke 1.21.11 — мод поверх базы 1.21.11, Loader 0.19.1+."
     },
     {
       "id": "ryzen-1.21.11",
@@ -646,7 +675,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/java21/bin/java.exe"
-      }
+      },
+      "description": "Ryzen 1.21.11 — мод поверх базы 1.21.11."
     },
     {
       "id": "damadlc-1.21.4",
@@ -661,7 +691,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/runtime/java-runtime-delta/windows-x64/java-runtime-delta/bin/java.exe"
-      }
+      },
+      "description": "DamaDLC 1.21.4 — мод поверх базы 1.21.4."
     },
     {
       "id": "arbuz-1.21.4",
@@ -676,7 +707,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/runtime/java-runtime-delta/windows-x64/java-runtime-delta/bin/java.exe"
-      }
+      },
+      "description": "Arbuz 1.21.4 — мод поверх базы 1.21.4."
     },
     {
       "id": "aspect-1.21.4",
@@ -691,7 +723,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/runtime/java-runtime-delta/windows-x64/java-runtime-delta/bin/java.exe"
-      }
+      },
+      "description": "AspectDLC 1.21.4 — мод поверх базы 1.21.4."
     },
     {
       "id": "debuda-1.21.4",
@@ -706,7 +739,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/runtime/java-runtime-delta/windows-x64/java-runtime-delta/bin/java.exe"
-      }
+      },
+      "description": "Debuda 1.21.4 — мод поверх базы 1.21.4."
     },
     {
       "id": "ineedweed-1.21.4",
@@ -721,7 +755,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/runtime/java-runtime-delta/windows-x64/java-runtime-delta/bin/java.exe"
-      }
+      },
+      "description": "Liminar free (бывший Ineedweed) 1.21.4 — мод поверх базы 1.21.4."
     },
     {
       "id": "meow-1.21.4",
@@ -736,7 +771,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/runtime/java-runtime-delta/windows-x64/java-runtime-delta/bin/java.exe"
-      }
+      },
+      "description": "Meow 1.21.4 — мод поверх базы 1.21.4."
     },
     {
       "id": "papus-1.21.4",
@@ -751,7 +787,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/runtime/java-runtime-delta/windows-x64/java-runtime-delta/bin/java.exe"
-      }
+      },
+      "description": "Papus 1.21.4 — мод поверх базы 1.21.4."
     },
     {
       "id": "voidstrike-1.21.4",
@@ -766,7 +803,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/runtime/java-runtime-delta/windows-x64/java-runtime-delta/bin/java.exe"
-      }
+      },
+      "description": "Voidstrike 1.21.4 — мод поверх базы 1.21.4."
     },
     {
       "id": "wayne-1.21.4",
@@ -781,7 +819,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/runtime/java-runtime-delta/windows-x64/java-runtime-delta/bin/java.exe"
-      }
+      },
+      "description": "Wayne 1.21.4 — мод поверх базы 1.21.4."
     },
     {
       "id": "doomsday-1.21.4",
@@ -796,7 +835,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/runtime/java-runtime-delta/windows-x64/java-runtime-delta/bin/java.exe"
-      }
+      },
+      "description": "DoomsDay 1.21.4 — мод поверх базы 1.21.4."
     },
     {
       "id": "britva-1.21.4",
@@ -811,7 +851,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/runtime/java-runtime-delta/windows-x64/java-runtime-delta/bin/java.exe"
-      }
+      },
+      "description": "Britva 1.21.4 — мод поверх базы 1.21.4."
     },
     {
       "id": "cometa-1.21.11",
@@ -826,7 +867,8 @@
       "entry": {
         "argFile": "launch.args",
         "java": "{base}/java21/bin/java.exe"
-      }
+      },
+      "description": "Cometa 1.21.11 — клиент со своим рантаймом; локальной папки нет, ставится заново из каталога."
     },
     {
       "id": "flowerlegit-offline",
@@ -840,7 +882,8 @@
       "entry": {
         "bat": "FlowerLegit/start-client.bat",
         "console": true
-      }
+      },
+      "description": "FlowerLegit 1.21.11 (451 МБ): компактная сборка с одним клиентским модом."
     }
   ],
   "bases": {
