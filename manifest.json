@@ -1,8 +1,8 @@
 {
-  "version": "1.24.44",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.44/NAVIlauncher.exe",
-  "sha256": "B9E5148D32EE77F570E6BE3F348118A7D91E5E00E5D5878BBB7FC51C1F45C652",
-  "size": 63652388,
+  "version": "1.24.45",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.45/NAVIlauncher.exe",
+  "sha256": "4C29D6CE55E04C877DC2E1FB5EC5615EE5552B6CA25B26B1999647E5494B6803",
+  "size": 63655323,
   "mirrors": [],
-  "notes": "Корзина: кнопка рядом с «Папка» — возврат папки клиента из clients-trash. Запись автоматически возвращается в список клиентов."
+  "notes": "Каталог: у всех 43 клиентов появились описания — что за сборка, версия и чем она отличается. Описание показывается в панели каталога под названием клиента."
 }
