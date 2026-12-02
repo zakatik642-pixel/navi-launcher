@@ -1,8 +1,8 @@
 {
-  "version": "1.24.35",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.35/NAVIlauncher.exe",
-  "sha256": "9890EF29604FC184AEA8830B9D561A02F71F5CDD6C12507560DE671CC17FB6E1",
-  "size": 63624798,
+  "version": "1.24.36",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.36/NAVIlauncher.exe",
+  "sha256": "6038CD571461B83CB8D43F4867B5E9579D9F871FDE4184B49FEDEB7B349B7E5C",
+  "size": 63629736,
   "mirrors": [],
-  "notes": "Исправлен запуск клиентов: в launch.args без --gameDir подставляется папка игры, сборкам без флага -cp добавляется classpath, Fabric Loader 0.20.1 идёт в комплекте и автоматически заменяет старые версии (0.19.5) — клиенты больше не падают и не грузят ваниль."
+  "notes": "Визуалы теперь отдельные клиенты: каждый скачивается со своим базовым рантаймом (26.2 / 1.21.11 / 1.21.4), получает собственную папку и запускается из списка клиентов. Выбор клиента для установки больше не нужен."
 }
