@@ -1,8 +1,8 @@
 {
-  "version": "1.24.39",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.39/NAVIlauncher.exe",
-  "sha256": "50CFC127DE4353477F923D8B32EF1DF59BDCA1A2FE2B5956E8E3527CD8F69E1D",
-  "size": 63639200,
+  "version": "1.24.40",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.40/NAVIlauncher.exe",
+  "sha256": "BB17591F493555CBF55EF073DAEF7A97295CAC7B80A9040F2CFD3F48AE1F2FDE",
+  "size": 63646386,
   "mirrors": [],
-  "notes": "Полноэкранный режим: F11, кнопка ▣ в шапке и выход по Esc. Помощник стал умнее — визуалы, моды, ошибки 401, Incompatible mods и sodium, антивирус, перенос папки, горячие клавиши; быстрые кнопки с частые вопросами и подсказки прямо по тексту ошибки."
+  "notes": "Управление клиентами: правый клик — «Проверить целостность», «Переустановить», «Удалить в корзину». Очередь закачек: несколько клиентов подряд, скорость и ETA. В логах кнопка «Что случилось?» — разбирает ошибку (память, моды, 401, шейдеры, classpath) и подсказывает решение."
 }
