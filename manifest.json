@@ -1,8 +1,8 @@
 {
-  "version": "1.24.42",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.42/NAVIlauncher.exe",
-  "sha256": "032332F6F311E03969DB0D742906E43242D0974A70C7BAAF5EA1390DB80C8B76",
-  "size": 63648968,
+  "version": "1.24.43",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.43/NAVIlauncher.exe",
+  "sha256": "39E52D6BD8892BD9DF1EA1395B6EACA8F858308558147A43483AE7374C633941",
+  "size": 63652499,
   "mirrors": [],
-  "notes": "Один экземпляр лаунчера: второе окно больше не запускается и не блокирует обновление. Безопасный режим: правый клик по клиенту → «Запустить без модов», моды автоматически возвращаются после выхода."
+  "notes": "Серверы: кнопка в шапке — список серверов, добавление адреса, проверка пинга и запуск клиента сразу на сервере (--server/--port)."
 }
