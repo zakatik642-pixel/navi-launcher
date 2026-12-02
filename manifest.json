@@ -1,8 +1,8 @@
 {
-  "version": "1.24.41",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.41/NAVIlauncher.exe",
-  "sha256": "874DE1E01188795F6400FC967AF7D72EAE0DB1B4CB8946686184E621F8330CFF",
-  "size": 63645928,
+  "version": "1.24.42",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.42/NAVIlauncher.exe",
+  "sha256": "032332F6F311E03969DB0D742906E43242D0974A70C7BAAF5EA1390DB80C8B76",
+  "size": 63648968,
   "mirrors": [],
-  "notes": "Окно больше не перетаскивается в полном экране и развёрнутом режиме: шапка держит позицию, кнопки свернуть и закрыть работают как обычно."
+  "notes": "Один экземпляр лаунчера: второе окно больше не запускается и не блокирует обновление. Безопасный режим: правый клик по клиенту → «Запустить без модов», моды автоматически возвращаются после выхода."
 }
