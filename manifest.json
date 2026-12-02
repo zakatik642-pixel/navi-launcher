@@ -1,8 +1,8 @@
 {
-  "version": "1.24.38",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.38/NAVIlauncher.exe",
-  "sha256": "55C80B30994530DB3ADF0D24AB807CD0BEAD7D5C7AA1A29F358769A8076EEAE3",
-  "size": 63633982,
+  "version": "1.24.39",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.39/NAVIlauncher.exe",
+  "sha256": "50CFC127DE4353477F923D8B32EF1DF59BDCA1A2FE2B5956E8E3527CD8F69E1D",
+  "size": 63639200,
   "mirrors": [],
-  "notes": "Новогоднее оформление: гирлянда лампочек под шапкой, золотой снег в декабре и панель «До праздника» — обратный отсчёт до ближайших дат со значками: Новый год, Рождество, 23 февраля, 8 Марта, Первомай, День Победы, День России и другие."
+  "notes": "Полноэкранный режим: F11, кнопка ▣ в шапке и выход по Esc. Помощник стал умнее — визуалы, моды, ошибки 401, Incompatible mods и sodium, антивирус, перенос папки, горячие клавиши; быстрые кнопки с частые вопросами и подсказки прямо по тексту ошибки."
 }
