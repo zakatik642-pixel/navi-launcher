@@ -1,8 +1,8 @@
 {
-  "version": "1.24.48",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.48/NAVIlauncher.exe",
-  "sha256": "A99BD7E58026159FB72238B8ED067B8BD400648B306B6B667A4077FB508631C0",
-  "size": 63656875,
+  "version": "1.24.49",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.49/NAVIlauncher.exe",
+  "sha256": "0A03F2145E7A8A4FCCBD76A6D7C0CD3082FEBEFEDBB5091FF14097EC21C12AC4",
+  "size": 63658842,
   "mirrors": [],
-  "notes": "Мало места: перед установкой лаунчер проверяет свободное место и пишет понятную причину вместо повторяющегося Errno 28 — «на диске не хватает места, освободи место или выбери другой диск»."
+  "notes": "Загрузки идут на выбранный диск: архивы и недокачанные .part складываются рядом с клиентом (<диск>\\.navi-downloads), а не на C. Выбор диска теперь реально влияет на установку."
 }
