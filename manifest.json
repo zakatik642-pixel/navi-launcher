@@ -1,8 +1,8 @@
 {
-  "version": "1.24.46",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.46/NAVIlauncher.exe",
-  "sha256": "38D8DD417FF2C79A39E36C4271DBECDFBABD456D9348D2000FE08B3EA21A94E0",
-  "size": 63656783,
+  "version": "1.24.47",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.47/NAVIlauncher.exe",
+  "sha256": "4D8DBFBEA216B96498EF6DE2C87F676F3351A113B07D5F38E95D3978D8E4A38F",
+  "size": 63657309,
   "mirrors": [],
-  "notes": "Пасхалки: код Konami, IDDQD, Herobrine и Show me the money, пять кликов по логотипу — всплывают достижения; на hero-карточке сплэш в духе Minecraft."
+  "notes": "Тёмная тема для диалогов: выбор диска установки, серверы, сообщения и поля ввода больше не белые — всё в чёрном стиле лаунчера."
 }
