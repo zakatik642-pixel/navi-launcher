@@ -1,8 +1,8 @@
 {
-  "version": "1.24.49",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.49/NAVIlauncher.exe",
-  "sha256": "0A03F2145E7A8A4FCCBD76A6D7C0CD3082FEBEFEDBB5091FF14097EC21C12AC4",
-  "size": 63658842,
+  "version": "1.24.50",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.50/NAVIlauncher.exe",
+  "sha256": "B86DDFD62EC236593F7AE812A44C618C31A5B78AD35F79DF0D49AC71C6C240FA",
+  "size": 63659312,
   "mirrors": [],
-  "notes": "Загрузки идут на выбранный диск: архивы и недокачанные .part складываются рядом с клиентом (<диск>\\.navi-downloads), а не на C. Выбор диска теперь реально влияет на установку."
+  "notes": "Полировка интерфейса: тонкие тёмные скроллбары, тёмные тултипы, акцентная рамка у полей в фокусе, счётчик клиентов в заголовке и понятные пустые состояния — «Ничего не найдено» и «Клиентов пока нет»."
 }
