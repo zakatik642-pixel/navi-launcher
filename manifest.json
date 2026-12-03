@@ -1,8 +1,8 @@
 {
-  "version": "1.24.47",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.47/NAVIlauncher.exe",
-  "sha256": "4D8DBFBEA216B96498EF6DE2C87F676F3351A113B07D5F38E95D3978D8E4A38F",
-  "size": 63657309,
+  "version": "1.24.48",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.48/NAVIlauncher.exe",
+  "sha256": "A99BD7E58026159FB72238B8ED067B8BD400648B306B6B667A4077FB508631C0",
+  "size": 63656875,
   "mirrors": [],
-  "notes": "Тёмная тема для диалогов: выбор диска установки, серверы, сообщения и поля ввода больше не белые — всё в чёрном стиле лаунчера."
+  "notes": "Мало места: перед установкой лаунчер проверяет свободное место и пишет понятную причину вместо повторяющегося Errno 28 — «на диске не хватает места, освободи место или выбери другой диск»."
 }
