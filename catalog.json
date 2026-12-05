@@ -885,6 +885,21 @@
         "height": 680
       },
       "description": "Combatant 26.2 — PvP-мод поверх общего рантайма 26.2 (fabric-api + combatant.jar); sodium-шейдеры из архива убраны."
+    },
+    {
+      "id": "expensive-26.2",
+      "name": "Expensive 26.2",
+      "version": "26.2",
+      "file": "expensive-26.2.zip",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/v1.9.6/expensive-26.2.zip",
+      "size": 907395574,
+      "sha256": "6894836527799DFB49C2ABE93B0A015D1CC5F475CC099D267DA74859179BD1B5",
+      "note": "26.2 · своя Java и свой лаунчер (bat)",
+      "entry": {
+        "bat": "start.bat",
+        "console": true
+      },
+      "description": "Expensive 26.2 — портативный клиент со своим лаунчером, Java и 105 модами; база 26.2 не нужна."
     }
   ],
   "bases": {
