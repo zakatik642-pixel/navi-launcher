@@ -1,8 +1,8 @@
 {
-  "version": "1.24.54",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.54/NAVIlauncher.exe",
-  "sha256": "8EAC8261A5D5A53E54550408B09AE976F4AD19E119C2BECFCCE42F265FD0A4C8",
-  "size": 64057084,
+  "version": "1.24.55",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.55/NAVIlauncher.exe",
+  "sha256": "D0B2D2DC9FFE7350B63706258BA9E5D83734719724A44EA46A02753E90A42BAA",
+  "size": 64057944,
   "mirrors": [],
-  "notes": "Timoha: в classpath добавлен discord-ipc (meteordevelopment), вшит в лаунчер — уходит NoClassDefFoundError meteordevelopment/discordipc/RichPresence."
+  "notes": "Рантайм 1.21.8: jar-клиенты под Minecraft 1.21.8 (Leet client) ставятся на отдельную базу base-1.21.8."
 }
