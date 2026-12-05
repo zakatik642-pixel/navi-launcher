@@ -143,6 +143,17 @@
       "size": 18012042,
       "sha512": "912e47f0b5d7bcc1088a88d1f490b5b686cc34361de35cf2d123cc045efc2ae8d80198e77c2f86fa333410691168879a6c4a509e03f0f81139b036f265bcb945",
       "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/rich-1.21.11.jar"
+    },
+    {
+      "id": "dystopia",
+      "name": "Dystopia client",
+      "desc": "Клиент Dystopia 38.1.5 · нужен Fabric API",
+      "version": "38.1.5",
+      "mc": "1.21.11",
+      "file": "dystopia-1.21.11.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/dystopia-1.21.11.jar",
+      "size": 171023613,
+      "sha512": "c95533d7bda9b039001bc7d53d51ff1c22b737ab95eb46858e099a3da9c0bf53d0b8ddd35d1a5e7ffc2a8c5e3e31b2d67caacabe9b929ee6de16b0a13019d4db"
     }
   ]
 }
