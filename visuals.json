@@ -101,17 +101,6 @@
       "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/mion-1.21.11.jar"
     },
     {
-      "id": "voltaris",
-      "name": "Voltaris 1 21 11",
-      "desc": "РљР»РёРµРЅС‚ Voltaris 1.0 В· РЅСѓР¶РµРЅ Fabric API",
-      "version": "1.0",
-      "mc": "1.21.11",
-      "file": "voltaris-1.21.11.jar",
-      "size": 185416454,
-      "sha512": "3993b25a4015ca16d4b278d8a757c1261bc7c02d99dcff5a41fa467af140f724e53cf9a1d7ee7b74d2976ec2c530a1b756e9203a73324583372b3d77ea6e37e0",
-      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/voltaris-1.21.11.jar"
-    },
-    {
       "id": "leet",
       "name": "Leet client",
       "desc": "РљР»РёРµРЅС‚ Leet 2.0 В· РЅСѓР¶РµРЅ Fabric API, 1.21.8",
@@ -176,6 +165,17 @@
       "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/cortex-1.21.11.jar",
       "size": 11510732,
       "sha512": "c3d187acc5d32b56224589feb63c57d95a119d78d3c219cb6eb6fd4f31ffb11cba401aaf59ca8d78fcc6c72d1abcca6538ae35faf9b7cedbb1a9bc05dbcac51c"
+    },
+    {
+      "id": "voltaris",
+      "name": "Voltaris 1 21 11",
+      "desc": "Клиент Voltaris 1.0 · нужен Fabric API",
+      "version": "1.0",
+      "mc": "1.21.11",
+      "file": "voltaris-1.21.11.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/voltaris-1.21.11.jar",
+      "size": 184051756,
+      "sha512": "aa11f9696afbca22180e59a2e89aa75628a2a551bff34215647fffff27e3be3b6b60434f3258311649246c7bb49bb2998fd71268d453697426f29bce8b486158"
     }
   ]
 }
