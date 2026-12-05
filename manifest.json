@@ -1,8 +1,8 @@
 {
-  "version": "1.24.50",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.50/NAVIlauncher.exe",
-  "sha256": "B86DDFD62EC236593F7AE812A44C618C31A5B78AD35F79DF0D49AC71C6C240FA",
-  "size": 63659312,
+  "version": "1.24.51",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.51/NAVIlauncher.exe",
+  "sha256": "CB2CC32BDEE476FB1ADB2FDDD6694C87C29C09ECC5FC797D6C4AB648B451D1AA",
+  "size": 63659649,
   "mirrors": [],
-  "notes": "Полировка интерфейса: тонкие тёмные скроллбары, тёмные тултипы, акцентная рамка у полей в фокусе, счётчик клиентов в заголовке и понятные пустые состояния — «Ничего не найдено» и «Клиентов пока нет»."
+  "notes": "Починен запуск клиентов с относительными libs в launch.args (Timoha и подобные): библиотеки, minecraft.jar и assets берутся из папки базового рантайма, а gameDir остаётся папкой клиента. Уходит ошибка «ASM not detected on the classpath»."
 }
