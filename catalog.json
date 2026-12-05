@@ -902,6 +902,11 @@
       "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/v1.9.0/base-1.21.4.zip",
       "size": 539491781,
       "sha256": "E9BF908447DAC38E9A9417577157EB6BA20D3917575A7EF1F1A1D6FE1067F666"
+    },
+    "base-1.21.8": {
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/v1.9.4/base-1.21.8.zip",
+      "size": 543956458,
+      "sha256": "53DD6E7C8BF9E2F99F78372611D8DDEA87F027F1006772C9ECBA64E9A3F68858"
     }
   }
 }
