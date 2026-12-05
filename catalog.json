@@ -845,6 +845,46 @@
         "console": true
       },
       "description": "FlowerLegit 1.21.11 (451 МБ): компактная сборка с одним клиентским модом."
+    },
+    {
+      "id": "skycore-26.2",
+      "name": "SkyCore 26.2",
+      "version": "26.2",
+      "file": "skycore-26.2.zip",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/v1.9.3/skycore-26.2.zip",
+      "size": 194462025,
+      "sha256": "6191100B744E32B7C526010714BBFCCF77B167CF94B618157E0114121F5B899D",
+      "note": "26.2 · мод поверх рантайма",
+      "base": "base-26.2",
+      "entry": {
+        "java": "{base}/offline-run/java/bin/java.exe",
+        "classpathFile": "{base}/offline-run/classpath.json",
+        "classpathRoot": "{base}/offline-run/libs",
+        "classpathExtra": [
+          "{base}/offline-run/minecraft.jar"
+        ],
+        "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+        "version": "26.2",
+        "assetIndex": "32",
+        "assetsDir": "{base}/offline-run/assets",
+        "gameDir": "game",
+        "nativesDir": "{base}/offline-run/libs/windows-x64",
+        "tempDir": "{base}/offline-run/temp",
+        "javaFlags": [
+          "--enable-native-access=ALL-UNNAMED",
+          "--sun-misc-unsafe-memory-access=allow",
+          "-noverify",
+          "-XX:-UsePerfData"
+        ],
+        "jvmArgs": [
+          "-Dfabric.gameJarPath={base}/offline-run/minecraft.jar",
+          "-Duser.home={base}/offline-run/profile",
+          "-Djava.io.tmpdir={base}/offline-run/temp"
+        ],
+        "width": 1100,
+        "height": 680
+      },
+      "description": "Combatant 26.2 — PvP-мод поверх общего рантайма 26.2 (fabric-api + combatant.jar); sodium-шейдеры из архива убраны."
     }
   ],
   "bases": {
