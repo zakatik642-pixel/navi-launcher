@@ -1,8 +1,8 @@
 {
-  "version": "1.24.53",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.53/NAVIlauncher.exe",
-  "sha256": "8796B4156975B4CC473A5DF57E34851EE2B9B50487E366B8C748B62261E8287D",
-  "size": 64043011,
+  "version": "1.24.54",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.54/NAVIlauncher.exe",
+  "sha256": "8EAC8261A5D5A53E54550408B09AE976F4AD19E119C2BECFCCE42F265FD0A4C8",
+  "size": 64057084,
   "mirrors": [],
-  "notes": "Timoha: в classpath добавляется lwjgl-nanovg (вшит в лаунчер) — уходит NoClassDefFoundError org/lwjgl/nanovg/NVGPaint и клиент запускается."
+  "notes": "Timoha: в classpath добавлен discord-ipc (meteordevelopment), вшит в лаунчер — уходит NoClassDefFoundError meteordevelopment/discordipc/RichPresence."
 }
