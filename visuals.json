@@ -79,6 +79,17 @@
       "sha512": "8e05f3d52df1ed3e4fcba77510996b5bdd78771beb57b20f4e259b5b43054e41f35e2c35e6335574f1bf4fefa6512d62ad051db089abe193e28a6bcf5c75bd81"
     },
     {
+      "id": "phobia",
+      "name": "PHOBIA 26.3",
+      "desc": "Клиент PHOBIA 1.0-SNAPSHOT · нужен Fabric API, 26.3",
+      "version": "1.0-SNAPSHOT",
+      "mc": "26.3",
+      "file": "phobia-26.3.jar",
+      "size": 60158496,
+      "sha512": "098fb380b0fc2bed01901baa2d9b7c99469f43ef65ccac1056cc3bb33411f2c43b1a304064b240082018b5069980a559990f9ed31b76e9e34e7916d679fe4bbc",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/phobia-26.3.jar"
+    },
+    {
       "id": "mion",
       "name": "Mion client",
       "desc": "Клиент Mion Recode · нужен Fabric API",
