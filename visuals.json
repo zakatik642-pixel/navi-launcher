@@ -79,9 +79,20 @@
       "sha512": "8e05f3d52df1ed3e4fcba77510996b5bdd78771beb57b20f4e259b5b43054e41f35e2c35e6335574f1bf4fefa6512d62ad051db089abe193e28a6bcf5c75bd81"
     },
     {
+      "id": "mion",
+      "name": "Mion client",
+      "desc": "Клиент Mion Recode · нужен Fabric API",
+      "version": "1.0.01",
+      "mc": "1.21.11",
+      "file": "mion-1.21.11.jar",
+      "size": 8150950,
+      "sha512": "88582f9efd103ca6cda0e2276bc0708f306a6b578c54e14ce2a6059beff3e9628599321b0caa41f51eab151991dc72fc038fbb3cd90356ff74c1e28ba2f6fa3f",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/mion-1.21.11.jar"
+    },
+    {
       "id": "voltaris",
       "name": "Voltaris 1 21 11",
-      "desc": "Клиент Voltaris 1.0 · нужен Fabric API",
+      "desc": "РљР»РёРµРЅС‚ Voltaris 1.0 В· РЅСѓР¶РµРЅ Fabric API",
       "version": "1.0",
       "mc": "1.21.11",
       "file": "voltaris-1.21.11.jar",
@@ -92,7 +103,7 @@
     {
       "id": "leet",
       "name": "Leet client",
-      "desc": "Клиент Leet 2.0 · нужен Fabric API, 1.21.8",
+      "desc": "РљР»РёРµРЅС‚ Leet 2.0 В· РЅСѓР¶РµРЅ Fabric API, 1.21.8",
       "version": "2.0",
       "mc": "1.21.8",
       "file": "leet-1.21.8.jar",
@@ -103,7 +114,7 @@
     {
       "id": "astrumdlc",
       "name": "AstrumDLC",
-      "desc": "Клиент-визуал AstrumDLC · нужен Fabric API",
+      "desc": "РљР»РёРµРЅС‚-РІРёР·СѓР°Р» AstrumDLC В· РЅСѓР¶РµРЅ Fabric API",
       "version": "1.0-SNAPSHOT",
       "mc": "1.21.11",
       "file": "astrumdlc-1.21.11.jar",
@@ -114,7 +125,7 @@
     {
       "id": "rich",
       "name": "Rich 1 21 11",
-      "desc": "Клиент Rich 1.0.01 · нужен Fabric API",
+      "desc": "РљР»РёРµРЅС‚ Rich 1.0.01 В· РЅСѓР¶РµРЅ Fabric API",
       "version": "1.0.01",
       "mc": "1.21.11",
       "file": "rich-1.21.11.jar",
