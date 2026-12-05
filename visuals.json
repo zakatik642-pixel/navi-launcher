@@ -57,17 +57,6 @@
       "sha512": "887e2f52f641e96336e73486ae55854330dfe67b2dfea4f40dba363f9bda54aaca22748f3576d0a6809647a47138d7f3d6b1ca8c44404b138b8527ae4cd610ed"
     },
     {
-      "id": "auravisuals",
-      "name": "AuraVisuals",
-      "desc": "Визуальный клиент",
-      "version": "1.21.11",
-      "mc": "1.21.11",
-      "file": "AuraVisual.jar",
-      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/AuraVisual.jar",
-      "size": 152516434,
-      "sha512": "0a64726d37eeb57e42120781a368841d99e69ca1f827d42dc572dccd1a8d04b02d30dd02c0b26f58bba68ddaca3aaca21741396635f47952cc57ccbed78e1d39"
-    },
-    {
       "id": "andromeda",
       "name": "Andromeda",
       "desc": "Визуал, HUD и голосовой помощник",
@@ -176,6 +165,17 @@
       "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/voltaris-1.21.11.jar",
       "size": 184051756,
       "sha512": "aa11f9696afbca22180e59a2e89aa75628a2a551bff34215647fffff27e3be3b6b60434f3258311649246c7bb49bb2998fd71268d453697426f29bce8b486158"
+    },
+    {
+      "id": "auravisuals",
+      "name": "AuraVisuals",
+      "desc": "Визуальный клиент",
+      "version": "1.21.11",
+      "mc": "1.21.11",
+      "file": "AuraVisual.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/AuraVisual.jar",
+      "size": 152480924,
+      "sha512": "642a9873ee29b23d86aac15169c69ab078d6c7f544d5b635062b150e08c909994c8c586c8473fbb8b5ea1fbeedbffad00a6e644744035e0e43c92dc220a7588d"
     }
   ]
 }
