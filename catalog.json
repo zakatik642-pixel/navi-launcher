@@ -900,6 +900,195 @@
         "console": true
       },
       "description": "Expensive 26.2 — портативный клиент со своим лаунчером, Java и 105 модами; база 26.2 не нужна."
+    },
+    {
+      "id": "phobia",
+      "name": "PHOBIA 26.3",
+      "version": "1.0-SNAPSHOT",
+      "file": "phobia-26.3.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/phobia-26.3.jar",
+      "size": 60158496,
+      "sha512": "098fb380b0fc2bed01901baa2d9b7c99469f43ef65ccac1056cc3bb33411f2c43b1a304064b240082018b5069980a559990f9ed31b76e9e34e7916d679fe4bbc",
+      "mc": "26.3",
+      "jar": true,
+      "style": "args",
+      "base": "base-26.3",
+      "entry": {
+        "argFile": "launch.args",
+        "java": "{base}/java21/bin/java.exe",
+        "version": "26.3",
+        "gameDir": "game"
+      },
+      "note": "26.3 · мод поверх рантайма",
+      "description": "Клиент PHOBIA 1.0-SNAPSHOT · нужен Fabric API, 26.3"
+    },
+    {
+      "id": "mion",
+      "name": "Mion client",
+      "version": "1.0.01",
+      "file": "mion-1.21.11.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/mion-1.21.11.jar",
+      "size": 8150950,
+      "sha512": "88582f9efd103ca6cda0e2276bc0708f306a6b578c54e14ce2a6059beff3e9628599321b0caa41f51eab151991dc72fc038fbb3cd90356ff74c1e28ba2f6fa3f",
+      "mc": "1.21.11",
+      "jar": true,
+      "style": "args",
+      "base": "base-1.21.11",
+      "entry": {
+        "argFile": "launch.args",
+        "java": "{base}/java21/bin/java.exe",
+        "version": "1.21.11",
+        "gameDir": "game"
+      },
+      "note": "1.21.11 · мод поверх рантайма",
+      "description": "Клиент Mion Recode · нужен Fabric API"
+    },
+    {
+      "id": "leet",
+      "name": "Leet client",
+      "version": "2.0",
+      "file": "leet-1.21.8.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/leet-1.21.8.jar",
+      "size": 17138526,
+      "sha512": "ae0300c8543c0b94a23f8473070a28665ba9e585a31a314364d9e31abaa1a47ec87b9969d1944cc810595511e50920e4a801138c0a251e9a31f654dfbb22551c",
+      "mc": "1.21.8",
+      "jar": true,
+      "style": "args",
+      "base": "base-1.21.8",
+      "entry": {
+        "argFile": "launch.args",
+        "java": "{base}/java21/bin/java.exe",
+        "version": "1.21.8",
+        "gameDir": "game"
+      },
+      "note": "1.21.8 · мод поверх рантайма",
+      "description": "РљР»РёРµРЅС‚ Leet 2.0 В· РЅСѓР¶РµРЅ Fabric API, 1.21.8"
+    },
+    {
+      "id": "astrumdlc",
+      "name": "AstrumDLC",
+      "version": "1.0-SNAPSHOT",
+      "file": "astrumdlc-1.21.11.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/astrumdlc-1.21.11.jar",
+      "size": 64405088,
+      "sha512": "fc50ec95d6613f4374d71ab84f1c0dc1d60dc788d9cc3cabb888ac74781f4a613a0a3a60cd4b53c941a266e2f27674c99b5174d0b52127e111b7d55ad262c934",
+      "mc": "1.21.11",
+      "jar": true,
+      "style": "args",
+      "base": "base-1.21.11",
+      "entry": {
+        "argFile": "launch.args",
+        "java": "{base}/java21/bin/java.exe",
+        "version": "1.21.11",
+        "gameDir": "game"
+      },
+      "note": "1.21.11 · мод поверх рантайма",
+      "description": "РљР»РёРµРЅС‚-РІРёР·СѓР°Р» AstrumDLC В· РЅСѓР¶РµРЅ Fabric API"
+    },
+    {
+      "id": "rich",
+      "name": "Rich 1 21 11",
+      "version": "1.0.01",
+      "file": "rich-1.21.11.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/rich-1.21.11.jar",
+      "size": 18012042,
+      "sha512": "912e47f0b5d7bcc1088a88d1f490b5b686cc34361de35cf2d123cc045efc2ae8d80198e77c2f86fa333410691168879a6c4a509e03f0f81139b036f265bcb945",
+      "mc": "1.21.11",
+      "jar": true,
+      "style": "args",
+      "base": "base-1.21.11",
+      "entry": {
+        "argFile": "launch.args",
+        "java": "{base}/java21/bin/java.exe",
+        "version": "1.21.11",
+        "gameDir": "game"
+      },
+      "note": "1.21.11 · мод поверх рантайма",
+      "description": "РљР»РёРµРЅС‚ Rich 1.0.01 В· РЅСѓР¶РµРЅ Fabric API"
+    },
+    {
+      "id": "dystopia",
+      "name": "Dystopia client",
+      "version": "38.1.5",
+      "file": "dystopia-1.21.11.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/dystopia-1.21.11.jar",
+      "size": 171023613,
+      "sha512": "c95533d7bda9b039001bc7d53d51ff1c22b737ab95eb46858e099a3da9c0bf53d0b8ddd35d1a5e7ffc2a8c5e3e31b2d67caacabe9b929ee6de16b0a13019d4db",
+      "mc": "1.21.11",
+      "jar": true,
+      "style": "args",
+      "base": "base-1.21.11",
+      "entry": {
+        "argFile": "launch.args",
+        "java": "{base}/java21/bin/java.exe",
+        "version": "1.21.11",
+        "gameDir": "game"
+      },
+      "note": "1.21.11 · мод поверх рантайма",
+      "description": "Клиент Dystopia 38.1.5 · нужен Fabric API"
+    },
+    {
+      "id": "angledlc",
+      "name": "Angle DLC",
+      "version": "1.0.0",
+      "file": "angledlc-1.21.11.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/angledlc-1.21.11.jar",
+      "size": 449802667,
+      "sha512": "b2b2a17399016834996aac5633f900f32be7f6689b1af28e7a375ad8e3cb86ab089b0a4eebb464e06006bfd8261aa018b0d1a92b39a04fadfa5b04941039814d",
+      "mc": "1.21.11",
+      "jar": true,
+      "style": "args",
+      "base": "base-1.21.11",
+      "entry": {
+        "argFile": "launch.args",
+        "java": "{base}/java21/bin/java.exe",
+        "version": "1.21.11",
+        "gameDir": "game"
+      },
+      "note": "1.21.11 · мод поверх рантайма",
+      "description": "Клиент Angle DLC 1.0.0 · нужен Fabric API"
+    },
+    {
+      "id": "cortex",
+      "name": "Cortex 1 21 11",
+      "version": "0.1.1",
+      "file": "cortex-1.21.11.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/cortex-1.21.11.jar",
+      "size": 11510732,
+      "sha512": "c3d187acc5d32b56224589feb63c57d95a119d78d3c219cb6eb6fd4f31ffb11cba401aaf59ca8d78fcc6c72d1abcca6538ae35faf9b7cedbb1a9bc05dbcac51c",
+      "mc": "1.21.11",
+      "jar": true,
+      "style": "args",
+      "base": "base-1.21.11",
+      "entry": {
+        "argFile": "launch.args",
+        "java": "{base}/java21/bin/java.exe",
+        "version": "1.21.11",
+        "gameDir": "game"
+      },
+      "note": "1.21.11 · мод поверх рантайма",
+      "description": "Клиент Cortex Offline 0.1.1 · нужен Fabric API"
+    },
+    {
+      "id": "voltaris",
+      "name": "Voltaris 1 21 11",
+      "version": "1.0",
+      "file": "voltaris-1.21.11.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/voltaris-1.21.11.jar",
+      "size": 184051756,
+      "sha512": "aa11f9696afbca22180e59a2e89aa75628a2a551bff34215647fffff27e3be3b6b60434f3258311649246c7bb49bb2998fd71268d453697426f29bce8b486158",
+      "mc": "1.21.11",
+      "jar": true,
+      "style": "args",
+      "base": "base-1.21.11",
+      "entry": {
+        "argFile": "launch.args",
+        "java": "{base}/java21/bin/java.exe",
+        "version": "1.21.11",
+        "gameDir": "game"
+      },
+      "note": "1.21.11 · мод поверх рантайма",
+      "description": "Клиент Voltaris 1.0 · нужен Fabric API"
     }
   ],
   "bases": {
