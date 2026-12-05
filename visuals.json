@@ -154,6 +154,17 @@
       "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/dystopia-1.21.11.jar",
       "size": 171023613,
       "sha512": "c95533d7bda9b039001bc7d53d51ff1c22b737ab95eb46858e099a3da9c0bf53d0b8ddd35d1a5e7ffc2a8c5e3e31b2d67caacabe9b929ee6de16b0a13019d4db"
+    },
+    {
+      "id": "angledlc",
+      "name": "Angle DLC",
+      "desc": "Клиент Angle DLC 1.0.0 · нужен Fabric API",
+      "version": "1.0.0",
+      "mc": "1.21.11",
+      "file": "angledlc-1.21.11.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/angledlc-1.21.11.jar",
+      "size": 449802667,
+      "sha512": "b2b2a17399016834996aac5633f900f32be7f6689b1af28e7a375ad8e3cb86ab089b0a4eebb464e06006bfd8261aa018b0d1a92b39a04fadfa5b04941039814d"
     }
   ]
 }
