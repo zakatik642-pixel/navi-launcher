@@ -165,6 +165,17 @@
       "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/angledlc-1.21.11.jar",
       "size": 449802667,
       "sha512": "b2b2a17399016834996aac5633f900f32be7f6689b1af28e7a375ad8e3cb86ab089b0a4eebb464e06006bfd8261aa018b0d1a92b39a04fadfa5b04941039814d"
+    },
+    {
+      "id": "cortex",
+      "name": "Cortex 1 21 11",
+      "desc": "Клиент Cortex Offline 0.1.1 · нужен Fabric API",
+      "version": "0.1.1",
+      "mc": "1.21.11",
+      "file": "cortex-1.21.11.jar",
+      "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/visuals-v1/cortex-1.21.11.jar",
+      "size": 11510732,
+      "sha512": "c3d187acc5d32b56224589feb63c57d95a119d78d3c219cb6eb6fd4f31ffb11cba401aaf59ca8d78fcc6c72d1abcca6538ae35faf9b7cedbb1a9bc05dbcac51c"
     }
   ]
 }
