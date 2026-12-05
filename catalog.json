@@ -224,9 +224,9 @@
       "version": "1.21.4",
       "file": "essence-1.21.4.zip",
       "url": "https://github.com/zakatik642-pixel/navi-catalog/releases/download/v1.8.1/essence-1.21.4.zip",
-      "size": 576579620,
-      "sha256": "F4EAEB61C9B2C333C8FAAF0BD59D3E419E736AC2FE9B925817538DC07F60F7AF",
-      "note": "1.21.4 · 550 МБ",
+      "size": 576496130,
+      "sha256": "B026DC5D2A92D5E604A0B82BC26247B40C6E7DA3EF028B0DBA08B7D5B4314B7E",
+      "note": "1.21.4 · авто-открытие ссылки удалено",
       "entry": {
         "bat": "Essence-1.21.4/START-ESSENCE.bat",
         "console": true
