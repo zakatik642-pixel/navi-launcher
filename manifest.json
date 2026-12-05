@@ -1,8 +1,8 @@
 {
-  "version": "1.24.52",
-  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.52/NAVIlauncher.exe",
-  "sha256": "782441A6BEC84A5122B98E5F53009B3D251E808916B3BE4738526CFEE2D8EC25",
-  "size": 63659821,
+  "version": "1.24.53",
+  "url": "https://github.com/zakatik642-pixel/navi-launcher/releases/download/v1.24.53/NAVIlauncher.exe",
+  "sha256": "8796B4156975B4CC473A5DF57E34851EE2B9B50487E366B8C748B62261E8287D",
+  "size": 64043011,
   "mirrors": [],
-  "notes": "Фикс запуска клиентов с относительным gameJarPath (Timoha): путь к minecraft.jar переводится в абсолютный внутри базового рантайма — уходит «game provider couldn't locate the game»."
+  "notes": "Timoha: в classpath добавляется lwjgl-nanovg (вшит в лаунчер) — уходит NoClassDefFoundError org/lwjgl/nanovg/NVGPaint и клиент запускается."
 }
